@@ -1,0 +1,73 @@
+{
+  "seed": 42,
+  "physics_hz": 240,
+  "control_hz": 20,
+  "arena_size_m": [
+    10.0,
+    8.0
+  ],
+  "grid_resolution_m": 0.05,
+  "lidar_beams": 180,
+  "lidar_noise_std_cm": 1.5,
+  "lidar_dropout_pct": 2.0,
+  "mission_distance_m": 28.09,
+  "localization": {
+    "lidar_slam": {
+      "ate_rmse_cm": 3.64,
+      "max_pos_error_cm": 7.01,
+      "final_drift_cm": 3.47,
+      "heading_rmse_deg": 0.53
+    },
+    "wheel_odometry": {
+      "ate_rmse_cm": 47.34,
+      "max_pos_error_cm": 113.86,
+      "final_drift_cm": 113.86,
+      "heading_rmse_deg": 10.24
+    },
+    "ate_rmse_reduction_pct": 92.31,
+    "heading_rmse_reduction_pct": 94.82
+  },
+  "mapping": {
+    "occupancy_accuracy_pct": 95.15,
+    "wall_precision_pct": 99.79,
+    "wall_recall_pct": 94.43,
+    "wall_f1_pct": 97.04,
+    "explored_area_pct": 99.43,
+    "explored_cells": 32201
+  },
+  "planning": {
+    "num_queries": 5,
+    "astar": {
+      "mean_nodes_expanded": 7738.2,
+      "mean_planning_time_ms": 42.26,
+      "mean_path_length_m": 9.738
+    },
+    "dijkstra": {
+      "mean_nodes_expanded": 16688.2,
+      "mean_planning_time_ms": 62.89,
+      "mean_path_length_m": 9.691
+    },
+    "node_reduction_pct": 53.63,
+    "speedup_factor": 1.49
+  },
+  "navigation": {
+    "slam_astar_dwa": {
+      "waypoints_reached": 9,
+      "total_waypoints": 9,
+      "collisions": 0,
+      "dynamic_obstacle_collisions": 0,
+      "min_clearance_cm": 3.79,
+      "mean_clearance_cm": 41.1,
+      "mission_time_s": 44.75
+    },
+    "odom_astar_pure_pursuit": {
+      "waypoints_reached": 3,
+      "total_waypoints": 9,
+      "collisions": 13,
+      "dynamic_obstacle_collisions": 0,
+      "min_clearance_cm": -4.01,
+      "mean_clearance_cm": 30.29,
+      "mission_time_s": 23.65
+    }
+  }
+}

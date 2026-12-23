@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lidar-slam-nav-sim"
+version = "1.0.0"
+description = "2D LiDAR SLAM, Bayesian Occupancy Grid Mapping, A* vs. Dijkstra Planning, and Dynamic Window Approach (DWA) Navigation Suite in PyBullet"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Aasutosh Verma" }]
+requires-python = ">=3.10"
+dependencies = [
+    "pybullet>=3.2.5",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
